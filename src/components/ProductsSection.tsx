@@ -8,11 +8,16 @@ const STATUS_LABELS = {
   "coming-soon": "Coming soon",
 } as const;
 
-export default function ProductsSection() {
+type ProductsSectionProps = {
+  hideHeader?: boolean;
+};
+
+export default function ProductsSection({ hideHeader = false }: ProductsSectionProps) {
   return (
-    <section id="products" className="section-y px-6 section-muted">
+    <section id="solutions" className="section-y px-6 section-muted">
       <div className="max-w-7xl mx-auto">
-        <div className="section-head max-w-2xl">
+        {!hideHeader && (
+          <div className="section-head max-w-2xl">
           <p className="text-xs text-primary uppercase tracking-widest font-medium mb-4">
             {PRODUCTS_INTRO.eyebrow}
           </p>
@@ -25,6 +30,7 @@ export default function ProductsSection() {
             {PRODUCTS_INTRO.description}
           </p>
         </div>
+        )}
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {PRODUCTS.map((product) => (

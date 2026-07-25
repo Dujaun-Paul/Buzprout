@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import PageHeader from "../components/PageHeader";
 import OutcomesList from "../components/OutcomesList";
-import { STOCK_VIDEOS } from "../data/videos";
 
 export default function OutcomesPage() {
   return (
@@ -11,8 +10,6 @@ export default function OutcomesPage() {
         eyebrow="Outcomes"
         title={<>Real fixes for real business problems</>}
         description="We hear what's not working, then set up the website, booking, or WhatsApp help that fixes it."
-        videoSrc={STOCK_VIDEOS.outcomes.src}
-        videoLabel={STOCK_VIDEOS.outcomes.label}
         cta={{ label: "Tell us what's slowing you down", to: "/contact" }}
       />
       <OutcomesList />

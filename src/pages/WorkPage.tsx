@@ -4,7 +4,6 @@ import WorkSection from "../components/WorkSection";
 import CaseStudiesSection from "../components/CaseStudiesSection";
 import TestimonialsSection from "../components/TestimonialsSection";
 import { INDUSTRIES } from "../data/industries";
-import { STOCK_VIDEOS } from "../data/videos";
 
 export default function WorkPage() {
   const [activeIndustry, setActiveIndustry] = useState<string | null>(null);
@@ -15,8 +14,6 @@ export default function WorkPage() {
         eyebrow="Work"
         title={<>Real businesses, real results</>}
         description="We fix what's costing you customers or time with websites, booking, and custom tools."
-        videoSrc={STOCK_VIDEOS.work.src}
-        videoLabel={STOCK_VIDEOS.work.label}
         cta={{ label: "Let's Improve Your Business", to: "/contact" }}
       />
 

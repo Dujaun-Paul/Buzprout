@@ -9,6 +9,7 @@ export const FOOTER_LEGAL = [
 
 export const NAV_LINKS = [
   { label: "Outcomes", to: "/outcomes" },
+  { label: "Solutions", to: "/solutions" },
   { label: "Work", to: "/work" },
   { label: "About", to: "/about" },
   { label: "Pricing", to: "/pricing" },
@@ -17,6 +18,7 @@ export const NAV_LINKS = [
 
 export const FOOTER_EXPLORE = [
   { label: "Outcomes", to: "/outcomes" },
+  { label: "Solutions", to: "/solutions" },
   { label: "Work", to: "/work" },
   { label: "About", to: "/about" },
   { label: "Pricing", to: "/pricing" },

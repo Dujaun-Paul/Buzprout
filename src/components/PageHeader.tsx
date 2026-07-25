@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import StockVideo from "./StockVideo";
 import StockImage from "./StockImage";
+import SectionBackdrop from "./SectionBackdrop";
 
 type PageHeaderProps = {
   eyebrow: string;
@@ -40,18 +41,7 @@ export default function PageHeader({
           }}
         />
       )}
-      {!hasVideo && (
-        <>
-          <div
-            className="absolute inset-0 opacity-50"
-            style={{
-              backgroundImage: "radial-gradient(circle, rgba(27,122,74,0.07) 1px, transparent 1px)",
-              backgroundSize: "32px 32px",
-            }}
-          />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(27,122,74,0.06),transparent)]" />
-        </>
-      )}
+      {!hasVideo && <SectionBackdrop />}
 
       <div className="relative max-w-3xl mx-auto text-center">
         <p className="text-xs text-primary uppercase tracking-widest font-medium mb-4">{eyebrow}</p>

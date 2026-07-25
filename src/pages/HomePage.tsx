@@ -1,14 +1,14 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import StockVideo from "../components/StockVideo";
+import SectionBackdrop from "../components/SectionBackdrop";
 import StockImage from "../components/StockImage";
 import OutcomesList from "../components/OutcomesList";
+import ProductsSection from "../components/ProductsSection";
 import ProcessSection from "../components/ProcessSection";
 import InsightsSection from "../components/InsightsSection";
 import { CONTACT } from "../data/contact";
 import { PROJECTS } from "../data/projects";
 import { SITE } from "../data/site";
-import { STOCK_VIDEOS } from "../data/videos";
 import { STOCK_IMAGES } from "../data/images";
 
 export default function HomePage() {
@@ -17,11 +17,7 @@ export default function HomePage() {
   return (
     <>
       <section className="relative pt-28 pb-16 md:pt-36 md:pb-28 px-6 overflow-hidden min-h-[70vh] md:min-h-[85vh] flex items-center">
-        <StockVideo
-          src={STOCK_VIDEOS.hero.src}
-          label={STOCK_VIDEOS.hero.label}
-        />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(27,122,74,0.06),transparent)]" />
+        <SectionBackdrop />
 
         <div className="relative max-w-4xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-semibold leading-[1.08] tracking-tight text-foreground mb-7 animate-fade-up">
@@ -76,6 +72,8 @@ export default function HomePage() {
       </section>
 
       <OutcomesList limit={3} showLink />
+
+      <ProductsSection />
 
       <section className="section-y-md px-6 section-muted">
         <div className="max-w-7xl mx-auto">

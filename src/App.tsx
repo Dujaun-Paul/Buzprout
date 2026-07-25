@@ -8,6 +8,7 @@ import PricingPage from "./pages/PricingPage";
 import AcademyPage from "./pages/AcademyPage";
 import ContactPage from "./pages/ContactPage";
 import AssessmentPage from "./pages/AssessmentPage";
+import SolutionsPage from "./pages/SolutionsPage";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="outcomes" element={<OutcomesPage />} />
           <Route path="work" element={<WorkPage />} />
+          <Route path="solutions" element={<SolutionsPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="pricing" element={<PricingPage />} />
           <Route path="academy" element={<AcademyPage />} />

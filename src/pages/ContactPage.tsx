@@ -1,7 +1,6 @@
 import PageHeader from "../components/PageHeader";
 import ContactSection from "../components/ContactSection";
 import FaqSection from "../components/FaqSection";
-import { STOCK_VIDEOS } from "../data/videos";
 
 export default function ContactPage() {
   return (
@@ -15,8 +14,6 @@ export default function ContactPage() {
           </>
         }
         description="Tell us what's slowing you down. We'll point you to the right fix on a free call."
-        videoSrc={STOCK_VIDEOS.contact.src}
-        videoLabel={STOCK_VIDEOS.contact.label}
       />
       <ContactSection compact />
       <FaqSection />
