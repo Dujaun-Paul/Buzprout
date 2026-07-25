@@ -8,6 +8,10 @@ export const FAQS = [
     a: "The ranges on our pricing page are starting points. We confirm scope and give you a firm quote after a free call.",
   },
   {
+    q: "Can I use your existing software instead of a custom build?",
+    a: "Yes. Yaadex and our shipping management platform are part of Buzprout's solutions portfolio — business clients can use them as-is or with customization. If your needs are different, we'll build something custom.",
+  },
+  {
     q: "Can I upgrade later?",
     a: "Yes. You can start with a site, add booking or a dashboard, then move into custom software as your business grows.",
   },

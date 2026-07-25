@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
-import { PRODUCTS } from "../data/products";
+import { Link } from "react-router-dom";
+import { PRODUCTS, PRODUCTS_INTRO } from "../data/products";
 
 const STATUS_LABELS = {
   live: "Live",
@@ -13,13 +14,15 @@ export default function ProductsSection() {
       <div className="max-w-7xl mx-auto">
         <div className="section-head max-w-2xl">
           <p className="text-xs text-primary uppercase tracking-widest font-medium mb-4">
-            Products
+            {PRODUCTS_INTRO.eyebrow}
           </p>
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-5">
-            Software born from<br />real client problems.
+            Use what we've built
+            <br />
+            or go custom.
           </h2>
           <p className="text-muted-foreground leading-relaxed">
-            We spot the same headaches across clients, then build products so more businesses can fix them without a full custom job.
+            {PRODUCTS_INTRO.description}
           </p>
         </div>
 
@@ -62,7 +65,7 @@ export default function ProductsSection() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline underline-offset-4"
                 >
-                  Visit {product.name} <ArrowUpRight size={14} />
+                  View {product.name} <ArrowUpRight size={14} />
                 </a>
               ) : (
                 <span className="text-sm text-muted-foreground">On the roadmap</span>
@@ -70,6 +73,14 @@ export default function ProductsSection() {
             </div>
           ))}
         </div>
+
+        <p className="mt-10 text-sm text-muted-foreground max-w-2xl">
+          Nothing here fits exactly?{" "}
+          <Link to="/contact" className="text-primary hover:underline underline-offset-4">
+            Tell us what you need
+          </Link>{" "}
+          — custom websites, booking systems, and operational tools are what we do too.
+        </p>
       </div>
     </section>
   );

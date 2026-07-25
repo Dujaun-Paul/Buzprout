@@ -69,10 +69,10 @@ export const PROJECTS: Project[] = [
   {
     title: "Yaadex",
     category: "Scale without chaos",
-    desc: "Dispatch dashboard that replaces lost orders in WhatsApp as delivery volume grows.",
+    desc: "Dispatch and shipping solutions from Buzprout's portfolio — last-mile dispatch plus an international shipping portal for customer tracking and documents.",
     image: "/projects/yaadex.png",
     url: "https://yaadex.com",
-    tags: ["Less chaos", "Happy customers", "Dispatch clarity", "Jamaica"],
+    tags: ["Less chaos", "Shipping portal", "Dispatch clarity", "Jamaica"],
     impact: "Grow without the mess",
     industryIds: ["logistics", "startups"],
     metric: "Orders tracked in one place",

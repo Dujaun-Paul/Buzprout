@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Buzprout logo export</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Onest", system-ui, sans-serif;
+        background: #e8eeeb;
+        padding: 40px;
+      }
+
+      .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+      }
+
+      .export-target {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* Wordmark — dark on transparent */
+      #wordmark {
+        padding: 24px 32px;
+        background: transparent;
+      }
+
+      #wordmark .logo-text {
+        font-size: 72px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: #0b1f2a;
+        line-height: 1;
+        white-space: nowrap;
+      }
+
+      #wordmark .logo-text .accent {
+        color: #1b7a4a;
+      }
+
+      /* Wordmark — light on transparent (dark backgrounds) */
+      #wordmark-white {
+        padding: 24px 32px;
+        background: transparent;
+      }
+
+      #wordmark-white .logo-text {
+        font-size: 72px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: #eef4f1;
+        line-height: 1;
+        white-space: nowrap;
+      }
+
+      #wordmark-white .logo-text .accent {
+        color: #3d9f6a;
+      }
+
+      /* Icon */
+      #icon-512,
+      #icon-128 {
+        background: transparent;
+      }
+
+      .icon-mark {
+        width: 512px;
+        height: 512px;
+        border-radius: 112px;
+        background: #0b1f2a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #1b7a4a;
+        font-size: 304px;
+        font-weight: 700;
+        line-height: 1;
+      }
+
+      #icon-128 .icon-mark {
+        width: 128px;
+        height: 128px;
+        border-radius: 28px;
+        font-size: 76px;
+      }
+
+      /* Horizontal lockup */
+      #lockup {
+        padding: 24px 32px;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      #lockup .icon-mark {
+        width: 96px;
+        height: 96px;
+        border-radius: 21px;
+        font-size: 57px;
+        flex-shrink: 0;
+      }
+
+      #lockup .logo-text {
+        font-size: 56px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: #0b1f2a;
+        line-height: 1;
+        white-space: nowrap;
+      }
+
+      #lockup .logo-text .accent {
+        color: #1b7a4a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grid">
+      <div id="wordmark" class="export-target">
+        <span class="logo-text"><span class="accent">Buz</span>prout</span>
+      </div>
+
+      <div id="wordmark-white" class="export-target">
+        <span class="logo-text"><span class="accent">Buz</span>prout</span>
+      </div>
+
+      <div id="icon-512" class="export-target">
+        <div class="icon-mark">B</div>
+      </div>
+
+      <div id="icon-128" class="export-target">
+        <div class="icon-mark">B</div>
+      </div>
+
+      <div id="lockup" class="export-target">
+        <div class="icon-mark">B</div>
+        <span class="logo-text"><span class="accent">Buz</span>prout</span>
+      </div>
+    </div>
+  </body>
+</html>
