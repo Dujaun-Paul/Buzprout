@@ -249,7 +249,15 @@ export const PACKAGES: Package[] = [
   },
 ];
 
-export const ADD_ONS = [
+export type AddOn = {
+  label: string;
+  price: string;
+  href?: string;
+};
+
+export const ADD_ONS: AddOn[] = [
+  { label: "1QR setup", price: "JMD $8K to $15K", href: "/pricing#digital-presence" },
+  { label: "Meta Business Suite", price: "JMD $20K to $25K", href: "/pricing#digital-presence" },
   { label: "Extra pages", price: "JMD $5K to $15K each" },
   { label: "Booking system", price: "JMD $30K to $100K" },
   { label: "Admin dashboard", price: "JMD $60K+" },

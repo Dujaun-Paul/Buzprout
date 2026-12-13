@@ -8,7 +8,7 @@ export default function SolutionsPage() {
       <PageHeader
         eyebrow="Solutions"
         title={<>Ready-made tools from real operations</>}
-        description="Yaadex, our shipping platform, and other Buzprout-built systems. Use them as-is, customize them, or ask us to build something from scratch."
+        description="1QR, Meta Business Suite setup, Yaadex, our shipping platform, and other systems from real client work. Use as-is, customize, or build from scratch."
         cta={{ label: "Talk about your setup", to: "/contact" }}
       />
       <ProductsSection hideHeader />

@@ -4,10 +4,28 @@ export type Product = {
   desc: string;
   status: "live" | "beta" | "coming-soon";
   url?: string;
+  /** Internal route (e.g. /1qr). Takes precedence over url when set. */
+  path?: string;
   tags: string[];
 };
 
 export const PRODUCTS: Product[] = [
+  {
+    name: "1QR",
+    tagline: "One scan, every link you need",
+    desc: "Dynamic QR hub for cards, counters, and doors. Update WhatsApp, site, and social without reprinting. Setup from JMD $8,000; Starter plan $0/mo for up to 5 links.",
+    status: "live",
+    path: "/1qr",
+    tags: ["QR", "Analytics", "Business cards"],
+  },
+  {
+    name: "Meta Business Suite setup",
+    tagline: "Facebook, Instagram, and WhatsApp wired together",
+    desc: "Done-for-you Business Suite, Page, IG, and WhatsApp Business. JMD $20,000 to $25,000 one-time. See pricing for scope.",
+    status: "live",
+    path: "/pricing#digital-presence",
+    tags: ["Meta", "WhatsApp", "Social"],
+  },
   {
     name: "Yaadex",
     tagline: "Dispatch without the WhatsApp chaos",

@@ -22,6 +22,7 @@ export const FOOTER_EXPLORE = [
   { label: "Work", to: "/work" },
   { label: "About", to: "/about" },
   { label: "Pricing", to: "/pricing" },
+  { label: "1QR", to: "/1qr" },
   { label: "Academy", to: "/academy" },
   { label: "Free assessment", to: "/assessment" },
 ] as const;

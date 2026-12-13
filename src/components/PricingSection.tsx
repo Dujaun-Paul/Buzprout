@@ -10,6 +10,7 @@ import {
   type PackageTier,
 } from "../data/packages";
 import { CONTACT } from "../data/contact";
+import DigitalPresencePricing from "./DigitalPresencePricing";
 
 export default function PricingSection() {
   return (
@@ -193,6 +194,8 @@ export default function PricingSection() {
           </div>
         </div>
 
+        <DigitalPresencePricing embedded showSectionHeader />
+
         {/* Tier groups */}
         <div className="space-y-20">
           {PRICING_LADDER.map((tierMeta) => (
@@ -210,15 +213,33 @@ export default function PricingSection() {
             the build.
           </p>
           <div className="flex flex-wrap gap-3">
-            {ADD_ONS.map((addon) => (
-              <div
-                key={addon.label}
-                className="px-4 py-2.5 rounded-full border border-border bg-background text-sm"
-              >
-                <span className="text-foreground font-medium">{addon.label}</span>
-                <span className="text-muted-foreground ml-2">{addon.price}</span>
-              </div>
-            ))}
+            {ADD_ONS.map((addon) => {
+              const chip = (
+                <>
+                  <span className="text-foreground font-medium">{addon.label}</span>
+                  <span className="text-muted-foreground ml-2">{addon.price}</span>
+                </>
+              );
+              if (addon.href) {
+                return (
+                  <Link
+                    key={addon.label}
+                    to={addon.href}
+                    className="px-4 py-2.5 rounded-full border border-border bg-background text-sm hover:border-primary/40 transition-colors"
+                  >
+                    {chip}
+                  </Link>
+                );
+              }
+              return (
+                <div
+                  key={addon.label}
+                  className="px-4 py-2.5 rounded-full border border-border bg-background text-sm"
+                >
+                  {chip}
+                </div>
+              );
+            })}
           </div>
         </div>
 

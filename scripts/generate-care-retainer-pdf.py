@@ -11,7 +11,7 @@ import markdown
 from fpdf import FPDF, FontFace, TextStyle
 
 ROOT = Path(__file__).resolve().parents[1]
-CLIENT_DIR = ROOT / "docs" / "clients" / "the-beauty-refinery-ja"
+DEFAULT_CLIENT_DIR = ROOT / "docs" / "clients" / "the-beauty-refinery-ja"
 DEFAULT_STEM = "referrer-pricing-guide"
 
 # fpdf2 does not apply <style> blocks; it renders them as visible text.
@@ -67,9 +67,9 @@ def register_fonts(pdf: FPDF) -> bool:
     return True
 
 
-def generate_pdf(stem: str) -> int:
-    md_path = CLIENT_DIR / f"{stem}.md"
-    pdf_path = CLIENT_DIR / f"{stem}.pdf"
+def generate_pdf(stem: str, client_dir: Path) -> int:
+    md_path = client_dir / f"{stem}.md"
+    pdf_path = client_dir / f"{stem}.pdf"
 
     if not md_path.exists():
         print(f"Missing source file: {md_path}", file=sys.stderr)
@@ -102,11 +102,18 @@ def main() -> int:
         default=[DEFAULT_STEM],
         help="Markdown file stem(s) without extension (default: referrer-pricing-guide)",
     )
+    parser.add_argument(
+        "--client-dir",
+        type=Path,
+        default=DEFAULT_CLIENT_DIR,
+        help="Folder containing <stem>.md (default: the-beauty-refinery-ja)",
+    )
     args = parser.parse_args()
+    client_dir = args.client_dir if args.client_dir.is_absolute() else ROOT / args.client_dir
 
     exit_code = 0
     for stem in args.stems:
-        if generate_pdf(stem) != 0:
+        if generate_pdf(stem, client_dir) != 0:
             exit_code = 1
     return exit_code
 

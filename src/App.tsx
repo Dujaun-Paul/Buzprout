@@ -9,6 +9,7 @@ import AcademyPage from "./pages/AcademyPage";
 import ContactPage from "./pages/ContactPage";
 import AssessmentPage from "./pages/AssessmentPage";
 import SolutionsPage from "./pages/SolutionsPage";
+import OneQrPage from "./pages/OneQrPage";
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="academy" element={<AcademyPage />} />
           <Route path="assessment" element={<AssessmentPage />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="1qr" element={<OneQrPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

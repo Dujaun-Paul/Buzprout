@@ -64,7 +64,14 @@ export default function ProductsSection({ hideHeader = false }: ProductsSectionP
                   </span>
                 ))}
               </div>
-              {product.url ? (
+              {product.path ? (
+                <Link
+                  to={product.path}
+                  className="inline-flex items-center gap-1.5 text-sm text-primary hover:underline underline-offset-4"
+                >
+                  View {product.name} <ArrowUpRight size={14} />
+                </Link>
+              ) : product.url ? (
                 <a
                   href={product.url}
                   target="_blank"
